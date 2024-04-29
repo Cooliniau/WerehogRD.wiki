@@ -2,6 +2,8 @@
 
 - Anyone that actually wishes to contribute to archiving needs to be at least familiar with commits, forks, pushes, and pulls. Familiarize yourself with how the process works in a nutshell, and I'd also recommend using *GitHub Desktop* just for ease of use (imo anyway; if you're already using something akin to it, stick with that).
 
+## **Preparing the Browser...**
+
 - Before anything else, make sure you have OldTwitter installed and ready to go. Then go to Twitter > click on your icon at the top right > Settings, and enable these settings (you can use Ctrl+F to Find these quickly)...
   - "Save preferred video quality" = Enable
   - "Disable large font for short/popular tweets" = Enable
@@ -25,6 +27,8 @@
     - Head over to the extension's dedicated Options page
     - Scroll down and click "Import"
     - Go to the .json file with SingleFile in its name (extracted from the .zip file), and import it.
+
+## **Archive...START !!**
 
 - With all of this taken care of, you can *now* start archiving pages!
   - Head over to the Werehog R&D Twitter Community page
