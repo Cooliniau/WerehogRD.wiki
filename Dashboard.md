@@ -8,9 +8,9 @@ Community and archive by ini (🟣) of Cooliniau.
 ## **Community Hubs**
 - Werehog R&D
 
-  - Twitter: https://twitter.com/i/communities/1547719903578243072
+  - Twitter Community: https://twitter.com/i/communities/1547719903578243072
 
-  - Discord: https://discord.gg/PfhJGVKNCT
+  - Discord Server: https://discord.gg/PfhJGVKNCT
 
 ## **ini's Notice**
 
