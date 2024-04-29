@@ -1,6 +1,18 @@
 #  **Getting Started**
 - Anyone that actually wishes to contribute to archiving needs to be at least familiar with commits, forks, pushes, and pulls. Familiarize yourself with how the process works in a nutshell, and I'd also recommend using *GitHub Desktop* just for ease of use (imo anyway; if you're already using something akin to it, stick with that).
 
+## **Essential Links**
+
+- Werehog R&D: https://twitter.com/i/communities/1547719903578243072 / https://discord.gg/PfhJGVKNCT
+
+- SingleFile: https://github.com/gildas-lormeau/SingleFile
+
+- OldTwitter: https://github.com/dimdenGD/OldTwitter
+
+- uBlock Origin: https://github.com/gorhill/uBlock
+
+- GitHub Desktop (if you want something easy-ish to use for repo management): https://desktop.github.com/
+
 ## **Preparing the Browser...**
 - Before anything else, make sure you have OldTwitter installed and ready to go. Then go to Twitter > click on your icon at the top right > Settings, and enable these settings (you can use Ctrl+F to Find these quickly)...
   - "Save preferred video quality" = Enable
