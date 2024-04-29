@@ -1,9 +1,7 @@
 #  **Getting Started**
-
 - Anyone that actually wishes to contribute to archiving needs to be at least familiar with commits, forks, pushes, and pulls. Familiarize yourself with how the process works in a nutshell, and I'd also recommend using *GitHub Desktop* just for ease of use (imo anyway; if you're already using something akin to it, stick with that).
 
 ## **Preparing the Browser...**
-
 - Before anything else, make sure you have OldTwitter installed and ready to go. Then go to Twitter > click on your icon at the top right > Settings, and enable these settings (you can use Ctrl+F to Find these quickly)...
   - "Save preferred video quality" = Enable
   - "Disable large font for short/popular tweets" = Enable
@@ -29,7 +27,6 @@
     - Go to the .json file with SingleFile in its name (extracted from the .zip file), and import it.
 
 ## **Archive...START !!**
-
 - With all of this taken care of, you can *now* start archiving pages!
   - Head over to the Werehog R&D Twitter Community page
   - Find any new Tweet that has yet to be archived (you can check existing archives by clicking on the HTML files inside the repo)
@@ -56,3 +53,9 @@
       - Click on "Current Branch" > Switch to **main** first > Click on "Choose a branch to merge into **main**" > Select your branch > Click "Create merge commit" > Click on "Push origin" > Done!
       - If you wish to delete items you commited to both **main** and your branch, then delete the files in your local repo first while in **main** and then do it again while you are in YOUR own branch.
 - Be sure to click the "Fetch origin" button periodically in case any new changes to the repo have made—from there, click "Pull origin" to have those changes be applied to your local cloned repo. It is VERY important to make sure you are keeping your repo up-to-date and not commiting any out-of-date files !!
+
+# Mods
+- If you wish to upload mods pertaining to the Werehog's playstyle, you're free to do so with the "4 - Mods" folder! Just be sure to...
+  - Place that mod (whether it's a packaged ZIP file or raw mods files) within a folder with your username.
+  - Include a "ReadMe" text file within that folder that quickly details what the mod is doing, and also links your preferred social media platform
+    - If you were to copy/paste those details from your mod's GameBanana page, you're welcome to do that !!
