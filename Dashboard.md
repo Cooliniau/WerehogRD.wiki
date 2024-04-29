@@ -6,16 +6,11 @@ Community and archive by ini (🟣) of Cooliniau.
 ![KlubOutside_Bannerv3](https://github.com/Cooliniau/WerehogRD/assets/161521900/2b8df61e-4999-4ca6-965d-7b5dceb72390)
 
 ## **Essential Links (more info below)**
+- Werehog R&D
 
-- Werehog R&D: https://twitter.com/i/communities/1547719903578243072 / https://discord.gg/PfhJGVKNCT
+  - Twitter: https://twitter.com/i/communities/1547719903578243072
 
-- SingleFile: https://github.com/gildas-lormeau/SingleFile
-
-- OldTwitter: https://github.com/dimdenGD/OldTwitter
-
-- uBlock Origin: https://github.com/gorhill/uBlock
-
-- GitHub Desktop (if you want something easy-ish to use for repo management): https://desktop.github.com/
+  - Discord: https://discord.gg/PfhJGVKNCT
 
 ## **ini's Notice**
 
