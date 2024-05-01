@@ -8,13 +8,13 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 
 ## v1.0
-## Foreign Input Theory - Scenario 1 Transition Combos
+### Foreign Input Theory - Scenario 1 Transition Combos
 
 <u>Created by: ini of Cooliniau (@Cooliniau)</u>
 
 <u>Suggested Edits by: King Galactix (@KingGalactix)</u>
 
-## Transition Combo Pairs - Section 1: 3-Input Combos
+### Transition Combo Pairs - Section 1: 3-Input Combos
 
 **Set 1 - *Inverse* Pairs**
 
@@ -30,7 +30,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 -------------------------
 
-## Transition Combo Pairs - Section 2: 5-Input Combos
+### Transition Combo Pairs - Section 2: 5-Input Combos
 
 - Note 1: "| |" is used for combos that appear in BOTH inverse and reverse pairs.
 - Note 2: " * " is for combos that are overridden by existing combos; they won't be included.
@@ -79,7 +79,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 -------------------------
 
-## Transition Combo Pairs - Section 3: 8-Input Combos
+### Transition Combo Pairs - Section 3: 8-Input Combos
 
 **Set 1 - Reverse/*Inverse* Pairs**
 
@@ -134,7 +134,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 -------------------------
 
-## Transition Combo Pairs - Section 4: Aerial Attacks
+### Transition Combo Pairs - Section 4: Aerial Attacks
 
 - Note 1: "| |" is used for combos that appear in BOTH inverse and reverse pairs.
 - Note 2: " * " is for combos that are overridden by existing combos; they won't be included.
@@ -163,7 +163,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 -------------------------
 
-## Transition Combo Pairs - Section 5: Free-Form FI Combos
+### Transition Combo Pairs - Section 5: Free-Form FI Combos
 
 - Note 1: This section is to essentially allow for combos that go beyond their respective input limits to make certain combos have transitions when they normally wouldn't—otherwise known as "foreign exceptions" in the document.
 - Note 2: This section will also house more launcher FI combos, as well as rules for which attack type gets which launcher type.
