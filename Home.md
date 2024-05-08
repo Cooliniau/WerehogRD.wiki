@@ -1,11 +1,46 @@
-# **Mod 1: Foreign Input System**
+# Mod 1: Foreign Input System
 
 The Foreign Input System achieves the next step in Sonic Unleashed's combat system by introducing "foreign" or new transitional inputs, allowing players to switch between a pair of combos on the fly!
 
 [![Watch the video](https://img.youtube.com/vi/6TtobVV18hQ/maxresdefault.jpg)](https://youtu.be/6TtobVV18hQ)
 
+## FIS Terminology
+ - "FI" = Foreign Input; inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
+ - "UI" = Unique Input; inputs that contact the unique attacks/animations separate from the starting inputs of combos.
+ - "FIC" = Foreign Input Combo; combos that contain foreign inputs
+ - "FEC" = Foreign Exception Combo; combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts.
+   - Usually for the sake of visually completing an incomplete FIC, or for creating new combo strings.
+
 ## v2.0
 
+The newest update of Foreign Input System consists of...
+
+### Wild Extenders:
+ - Wild Whirl > Were-Tornado (Mash X)
+ - Were-hammer > Missile Punch (Mash Y)
+ - Wereclaw Charge > Werewheel Rush (LT/RT + LS Forward + Y > Mash Y)
+ - Triple Wild Claw > Earthshaker (LT/RT + LS Forward + X > Mash X)
+ - (Aerial) YYA-Y-XX-A/Y
+ - (Aerial) XXA-X-YY-A/X
+ - (Aerial) XXXX-XA
+ - (Aerial) YYYY-YA
+
+### Werewhip into...
+ - Feral Finishers (LB + LS Back + X > X or Y)
+ - Werewheel Rush Finisher (LB + LS Back + X > B)
+ - Sho-hog/claw-ken (LB + LS Back + X > A)
+
+### Tricky Tornado Uppercut into...
+ - 2nd Hurricane UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) X]
+ - 1st SSC UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) Y]
+
+### The Double Axle Combo Divekick
+ - Most aerial combos starting with X or Y can end in X or Y—the last input being the divekick
+   - XXA and YYA don't have a direct divekick transition, but have a workaround via Typhoon and Shooting Star
+ -  Can also be performed as a Finisher FI for UKS-to-UWC
+
+### New Aerial Options!
+ - **All** launchers can transition into Aerial version of Spinning Needle and Were-Rush by quick-hold-&-release of A and B respectively.
 
 ## v1.0 - Input List & Documentation
 ### Foreign Input Theory - Scenario 1 Transition Combos
