@@ -18,6 +18,8 @@ The newest update of Foreign Input System consists of...
 ### Wild Extenders:
  - Wild Whirl > Were-Tornado (Mash X)
  - Were-hammer > Missile Punch (Mash Y)
+ - Double Kick > Double Axle
+ - Rolling Kick > Wereclap
  - Wereclaw Charge > Werewheel Rush (LT/RT + LS Forward + Y > Mash Y)
  - Triple Wild Claw > Earthshaker (LT/RT + LS Forward + X > Mash X)
  - (Aerial) YYA-Y-XX-A/Y
@@ -25,12 +27,12 @@ The newest update of Foreign Input System consists of...
  - (Aerial) XXXX-XA
  - (Aerial) YYYY-YA
 
-### Werewhip into...
+### Shield Mechanics
+#### Werewhip into...
  - Feral Finishers (LB + LS Back + X > X or Y)
  - Werewheel Rush Finisher (LB + LS Back + X > B)
  - Sho-hog/claw-ken (LB + LS Back + X > A)
-
-### Tricky Tornado Uppercut into...
+#### Tricky Tornado Uppercut into...
  - 2nd Hurricane UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) X]
  - 1st SSC UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) Y]
 
