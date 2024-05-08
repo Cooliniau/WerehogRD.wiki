@@ -4,6 +4,8 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 [![Watch the video](https://img.youtube.com/vi/6TtobVV18hQ/maxresdefault.jpg)](https://youtu.be/6TtobVV18hQ)
 
+------------
+
 ## FIS Terminology
  - "FI" = Foreign Input; inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
  - "UI" = Unique Input; inputs that contact the unique attacks/animations separate from the starting inputs of combos.
@@ -11,15 +13,17 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
  - "FEC" = Foreign Exception Combo; combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts.
    - Usually for the sake of visually completing an incomplete FIC, or for creating new combo strings.
 
+------------
+
 ## v2.0
 
 The newest update of Foreign Input System consists of...
 
 ### Wild Extenders:
- - Wild Whirl > Were-Tornado (Mash X)
- - Were-hammer > Missile Punch (Mash Y)
- - Double Kick > Double Axle
- - Rolling Kick > Wereclap
+ - Wild Whirl > Were-Tornado (XXX-XX-B)
+ - Were-hammer > Missile Punch (YYY-YY-B)
+ - Double Kick > Double Axle (YXX-XX)
+ - Rolling Kick > Wereclap (XYY-YY)
  - Wereclaw Charge > Werewheel Rush (LT/RT + LS Forward + Y > Mash Y)
  - Triple Wild Claw > Earthshaker (LT/RT + LS Forward + X > Mash X)
  - (Aerial) YYA-Y-XX-A/Y
