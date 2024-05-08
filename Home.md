@@ -36,12 +36,14 @@ The newest update of Foreign Input System consists of...
 
 ### The Double Axle Combo Divekick
  - Most aerial combos starting with X or Y can end in X or Y—the last input being the divekick
-   - XXA and YYA don't have a direct divekick transition, but have a workaround via Typhoon and Shooting Star
+  - XXA and YYA don't have a direct divekick transition, but have a workaround via Typhoon and Shooting Star
  -  Can also be performed as a Finisher FI for UKS-to-UWC
 
 ### New Aerial Options!
  - **All** launchers can transition into Aerial version of Spinning Needle and Were-Rush by quick-hold-&-release of A or B respectively.
    - The timing can be tricky, so make sure to at LEAST hold the button during the launcher animation itself and then release during the end of it !!
+
+------------
 
 ## v1.0 - Input List & Documentation
 ### Foreign Input Theory - Scenario 1 Transition Combos
