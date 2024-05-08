@@ -72,7 +72,6 @@ The newest update of Foreign Input System consists of...
   - X-Y-(A)  =  Rolling Kick to Sho-hog-ken
   - Y-X-(A)  =  Double Kick to Sho-claw-ken
 
--------------------------
 
 ### Transition Combo Pairs - Section 2: 5-Input Combos
 
@@ -121,7 +120,6 @@ The newest update of Foreign Input System consists of...
     - ~YYY-X(Y)
       - ("~" means the combo is currently not possible due to the 1st UI of Double Axle sending Sonic into the air, rendering the Wereclap finisher inoperable)
 
--------------------------
 
 ### Transition Combo Pairs - Section 3: 8-Input Combos
 
@@ -176,7 +174,6 @@ The newest update of Foreign Input System consists of...
     - YY-XX-YY-X(Y)
     - YY-XX-YY-(YY)
 
--------------------------
 
 ### Transition Combo Pairs - Section 4: Aerial Attacks
 
@@ -205,7 +202,6 @@ The newest update of Foreign Input System consists of...
   
   - YY-X(Y)-A  =  Hurricane to Crescent Moon Strike
 
--------------------------
 
 ### Transition Combo Pairs - Section 5: Free-Form FI Combos
 
