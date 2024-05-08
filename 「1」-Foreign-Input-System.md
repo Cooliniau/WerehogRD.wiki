@@ -18,7 +18,8 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ## v2.0 - Implementation of Combo Extensions & New Aerial Moves
 
-<p>The newest update of Foreign Input System consists of...
+<details>
+<summary>The newest update of Foreign Input System consists of...</summary>
 
 ### Wild Extenders:
  - Wild Whirl > Were-Tornado (XXX-XX-B)
@@ -48,7 +49,8 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ### New Aerial Options!
  - **All** launchers can transition into Aerial version of Spinning Needle and Were-Rush by quick-hold-&-release of A or B respectively.
-   - The timing can be tricky, so make sure to at LEAST hold the button during the launcher animation itself and then release during the end of it !!</p>
+   - The timing can be tricky, so make sure to at LEAST hold the button during the launcher animation itself and then release during the end of it !!
+</details>
 
 ------------
 
