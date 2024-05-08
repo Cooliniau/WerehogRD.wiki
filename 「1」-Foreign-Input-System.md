@@ -54,7 +54,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ------------
 <details>
-## <summary>v1.0 - Input List & Documentation</summary>
+##<summary>v1.0 - Input List & Documentation</summary>
 ### Foreign Input Theory - Scenario 1 Transition Combos
 
 <u>Created by: ini of Cooliniau (@Cooliniau)</u>
