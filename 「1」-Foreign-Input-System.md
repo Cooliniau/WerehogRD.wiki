@@ -16,7 +16,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ------------
 
-## v2.0
+## v2.0 - Implementation of Combo Extensions & New Aerial Moves
 
 The newest update of Foreign Input System consists of...
 
