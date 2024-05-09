@@ -26,8 +26,8 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
  - Were-hammer > Missile Punch (YYY-YY-B)
  - Double Kick > Double Axle (YXX-XX)
  - Rolling Kick > Wereclap (XYY-YY)
- - Wereclaw Charge > Werewheel Rush (LT/RT + LS Forward + Y > Mash Y)
- - Triple Wild Claw > Earthshaker (LT/RT + LS Forward + X > Mash X)
+ - Wereclaw Charge > Werewheel Rush (Dash + Y > Mash Y)
+ - Triple Wild Claw > Earthshaker (Dash + X > Mash X)
  - (Aerial) YYA-Y-XX-A/Y
  - (Aerial) XXA-X-YY-A/X
  - (Aerial) XXXX-XA
