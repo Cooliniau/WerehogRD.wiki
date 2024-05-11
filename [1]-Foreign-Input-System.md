@@ -1,5 +1,5 @@
 # Mod 1: Foreign Input System
-## Members Involved - ini of Cooliniau, KingGalactix, BaconYum, NextinFRFX, Archie, Neco.Arc
+## Members Involved - ini of Cooliniau, KingGalactix, BaconYum, NextinFRFX, Archie, Neco.Arc/KirbyKrew
 
 The Foreign Input System achieves the next step in Sonic Unleashed's combat system by introducing "foreign" or new transitional inputs, allowing players to switch between a pair of combos on the fly!
 
@@ -226,17 +226,14 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
     - YY-XX(A)
   
   - Double Axle to Sho-hog-ken
-    
     - YYY-X(A)
   
   - Werewheel Rush to Sho-hog-ken
-    
     - YYYY-X(A)
     - YYYY-XX(A) 
     - YYYY-XXX(A)
   
   - Knuckle Sandwich and Unleashed Knuckle Sandwich to Sho-hog-ken
-    
     - YY-XX-Y(A)
     - YY-XX-YY-(A)
     - YY-XX-YY-X(A)
@@ -280,26 +277,29 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
   - Flying Double Punch Crush (FDPC) to Aerial Claw Slash & Spin (ACSS)
     - YY-A-(X)
       - "X" input uses the finisher of ACSS.
+
   - Feasible Typhoon to Shooting Star
-  
     - XXX-(Y)-A
       - "Y" input uses the 1st UI of Shooting Star Combo.
-  - Feasible Shooting Star to Typhoon
 
+  - Feasible Shooting Star to Typhoon
     - YYY-(X)-A
       - "X" input uses the 1st UI of Typhoon Combo.
+
   - ACSS to Typhoon to Hurricane
     - XX-A-(X)-(YY)-(A or X)
       - 3rd "X" input is the 1st UI of Typhoon Combo.
       - Last two "Y" inputs are the first two UIs of Hurricane Combo.
       - Last "A" input is for the Hurricane Combo Finisher.
         - Alternatively, last "X" input is for the Typhoon Combo Finisher.
+
   - FDPC to Shooting Star (SS) to Crescent Moon Strike (CMS)
     - YY-A-(Y)-(XX)-(A or Y)
       - 3rd "Y" input is the 1st UI of SS Combo.
       - Last two "X" inputs are the first two UIs of CMS.
       - Last "A" input is for the forwards punch finisher of CMS.
         - Alternatively, last "Y" input is for the SS Combo Finisher.
+
   - <u>*Potential* Foreign Inputs for FECs "ACSS-FDPC", "FDPC-ACSS", "ACSS-TC-HC", and "FDPC-SS-CMS"</u>
     - ACSS-FDPC into FDPC-SS-CMS
       - XX-A-(Y-XX-A or Y)
