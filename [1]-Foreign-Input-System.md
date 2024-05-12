@@ -28,9 +28,9 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
  - Double Kick > Double Axle (YXX-XX)
  - Rolling Kick > Wereclap (XYY-YY)
  - [v2.1] Feral Wild Whirl > Egg Scrambler (XXX-XX-B-YY)
-  - _[v2.0] Feral Wild Whirl > Were-Tornado_
+   - _[v2.0] Feral Wild Whirl > Were-Tornado_
  - [v2.1] Feral Were-hammer > Donkey Kick (YYY-YY-B-XX)
-  - _[v2.0] Feral Were-hammer > Missile Punch_
+   - _[v2.0] Feral Were-hammer > Missile Punch_
  - [v2.1] Werewheel Rush > Missile Punch (YYYY-XXX-B)
  - [v2.1] Earthshaker > Were-Tornado (XXXX-YYY-B)
 
