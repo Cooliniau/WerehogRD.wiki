@@ -25,10 +25,12 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ### Wild Extenders:
 #### Straight/Hook Attacks
- - Wild Whirl > Were-Tornado (XXX-XX-B)
- - Were-hammer > Missile Punch (YYY-YY-B)
  - Double Kick > Double Axle (YXX-XX)
  - Rolling Kick > Wereclap (XYY-YY)
+ - [v2.1] Feral Wild Whirl > Egg Scrambler (XXX-XX-B-YY)
+ - [v2.1] Feral Were-hammer > Donkey Kick (YYY-YY-B-XX)
+ - [v2.1] Werewheel Rush > Missile Punch (YYYY-XXX-B)
+ - [v2.1] Earthshaker > Were-Tornado (XXXX-YYY-B)
 
 #### Special Attacks
  - Wereclaw Charge > Werewheel Rush (Dash + Y > Mash Y)
