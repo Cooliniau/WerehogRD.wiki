@@ -297,29 +297,29 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
     - YYY-(X)-A
       - "X" input uses the 1st UI of Typhoon Combo.
 
-  - ACSS to Typhoon to Hurricane
+  - ACSS to Typhoon to Hurricane - ("Orbital Disk", as of ver2.0)
     - XX-A-(X)-(YY)-(A or X)
       - 3rd "X" input is the 1st UI of Typhoon Combo.
       - Last two "Y" inputs are the first two UIs of Hurricane Combo.
       - Last "A" input is for the Hurricane Combo Finisher.
         - Alternatively, last "X" input is for the Typhoon Combo Finisher.
 
-  - FDPC to Shooting Star (SS) to Crescent Moon Strike (CMS)
+  - FDPC to Shooting Star (SS) to Crescent Moon Strike (CMS) - ("Full Moon", as of ver2.0)
     - YY-A-(Y)-(XX)-(A or Y)
       - 3rd "Y" input is the 1st UI of SS Combo.
       - Last two "X" inputs are the first two UIs of CMS.
       - Last "A" input is for the forwards punch finisher of CMS.
         - Alternatively, last "Y" input is for the SS Combo Finisher.
 
-  - <u>*Potential* Foreign Inputs for FECs "ACSS-FDPC", "FDPC-ACSS", "ACSS-TC-HC", and "FDPC-SS-CMS"</u>
+  - <u>*Potential* Foreign Inputs for FECs "ACSS-FDPC", "FDPC-ACSS", "ACSS-TC-HC" (Orbital Disk), and "FDPC-SS-CMS" (Full Moon)</u>
     - ACSS-FDPC into FDPC-SS-CMS
       - XX-A-(Y-XX-A or Y)
     - FDPC-ACSS into ACSS-TC-HC
       - YY-A-(X-YY-A or X)
-    - Swapping between ACSS-TC-HC and FDPC-SS-CMS
+    - Swapping between ACSS-TC-HC (Orbital Disk) and FDPC-SS-CMS (Full Moon)
       - XX-A-X-Y(X)-A or (Y)
       - XX-A-X-Y(X)-A or X
-    - Swapping between FDPC-SS-CMS and ACSS-TC-HC
+    - Swapping between FDPC-SS-CMS (Full Moon) and ACSS-TC-HC (Orbital Disk)
       - YY-A-Y-X(Y)-A or (X)
       - YY-A-Y-X(Y)-A or Y
 </details>
