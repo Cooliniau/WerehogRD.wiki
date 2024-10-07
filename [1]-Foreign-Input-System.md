@@ -12,8 +12,8 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 ## FIS Terminology
  - "FI" = Foreign Input; inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
  - "UI" = Unique Input; inputs that contain the unique attacks/animations of a combo separate from the starting inputs.
- - "FIC" = Foreign Input Combo; combos that contain foreign inputs
- - "FEC" = Foreign Exception Combo; combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts.
+ - "FIC" = Foreign Input Combo; combos that contain transitional (foreign) inputs
+ - "FEC" = Foreign Exception Combo; combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts—usually more free-form compared to FICs.
    - Usually for the sake of visually completing an incomplete FIC, or for creating new combo strings.
 
 ------------
