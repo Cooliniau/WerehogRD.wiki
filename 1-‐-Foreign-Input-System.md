@@ -93,6 +93,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 - Note 1: "| |" is used for combos that appear in BOTH inverse and reverse pairs.
 - Note 2: " * " is for combos that are overridden by existing combos; they won't be included.
+  - Note 2.5: These combos are now possible, but change depending on the Combat Level...
 
 **Set 1 - Reverse Pairs**
 
@@ -106,6 +107,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
     - |XX-Y(XX)|
     - |XX-Y(X)Y|
     - |*XX-YY(X)|
+      - FIC can be done normally until after unlocking UWC—which then "Press X" will be "Quick Press-and-Release X"
   - Wereclap to Donkey Kick Finisher
     - |XXX-Y(X)|
   - Double Axle to Egg Scrambler Finisher
@@ -130,6 +132,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
     - YY-X(YY)
     - YY-X(Y)X
     - *YY-XX(Y)
+      - FIC can be done normally until after unlocking UWC—which then "Press Y" will be "Quick Press-and-Release Y".
   - Wereclap to Double Axle
     - |XXX-Y(X)|
   - Double Axle to Wereclap Finisher
@@ -181,6 +184,7 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
     - ~XX-YY-XX-Y(X)
     - XX-YY-XX-(XX)
       - ("~" means combos are currently not possible due to the 3rd UI of UWC sending Sonic into the air, rendering the UKS finisher inoperable)
+        - This is now "possible", as the last "X" input is wired as the Double Axle Combo's Divekick
   - Unleashed Knuckle Sandwich to Unleashed Wild Combo
     - YY-XX-Y(X)-(YY)
     - YY-XX-Y(X)-X(Y)
