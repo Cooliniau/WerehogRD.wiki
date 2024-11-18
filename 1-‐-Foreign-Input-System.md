@@ -60,9 +60,16 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 
   Existing and upcoming features for this next major update!
   - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
-  - Increased EXP absorption distance! Make the most of your EXP collection!
-  - Thanks to Starlight, the mod will get DLC Support for the XBOX 360 version!
-  - Only the main mod will be separated into X360 and PS3 versions for save compatibility.
+  - The main mod is separated into X360 and PS3 versions for save compatibility.
+  - EXP absorption distance has been increased! Make the most of your EXP collection!
+  - Thanks to Starlight, the mod has received DLC Support for ver3.0 XBOX 360 version, Combo Transitions Only, and Harder Enemies Addon). [Refer to this tutorial link for DLC mod installation.](https://gamebanana.com/tuts/17786)
+  - Also thanks to Starlight, a new Combo Practice Arena for you to peacefully improve your combo play!
+  - Backward Compatibility for version 1.0 and 2.0. You can finally access refined, past versions of FIS for your enhanced enjoyment!
+  - Divekicks are now triggered by quickly holding and releasing the A Button, commonly found in Finishers.
+  - Larger hitbox for the Punch Barrage of Unleashed Knuckle Sandwich (YY-XX-YY-(X)X)
+  - Fixed up the hit collision for Flying Double Punch Crush (Aerial YYA)
+  - Donkey Kick Combo and Egg Scrambler's transitions are now optimized to less accidentally trigger the alternates. This is balance things out for UKS (Unleashed Knuckle Sandwich) and UWC (Unleashed Wild Combo)
+  - All aerial combo FICs and FECs are now accessible through the Jump and Swing Ball combo routes.
 </details>
 
 ------------
