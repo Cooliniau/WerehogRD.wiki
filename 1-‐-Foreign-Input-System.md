@@ -3,6 +3,8 @@
 
 The Foreign Input System achieves the next step in Sonic Unleashed's combat system by introducing "foreign" or new transitional inputs, allowing players to switch between a pair of combos on the fly!
 
+[![Watch the video](https://img.youtube.com/vi/2K9qUvF5T/maxresdefault.jpg)](https://youtu.be/2K9qUvF5T)
+
 [![Watch the video](https://img.youtube.com/vi/6TtobVV18hQ/maxresdefault.jpg)](https://youtu.be/6TtobVV18hQ)
 
 [![Watch the video](https://img.youtube.com/vi/VcdpZPje3OU/maxresdefault.jpg)](https://youtu.be/VcdpZPje3OU)
@@ -18,6 +20,52 @@ The Foreign Input System achieves the next step in Sonic Unleashed's combat syst
 
 ------------
 
+## v3.0 - Implementation of Beta Attacks & the Air Levels
+
+<details>
+<summary>Elevate your mind and your combo play with ver3.0 of FIS!
+With the additions of Beta Attacks and the Air Levels—let's see where you can go.</summary>
+
+### What to Explore...
+#### 1. The Beta Attacks
+
+  Experience some retro attacks from Sonic Unleashed's beta, thanks to Archxe and BaconYum!
+  Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves ("||" means Hold/Release):
+
+  - YY-XX-Y-B: Knuckle Slam Combo
+  - YY-XX-Y|Y|: Claw Toss
+    - YY-XX-Y|Y|-X: Vertical Gatling Gun
+    - YY-XX-Y|Y|-B: Slanted Gatling Gun
+    - YY-XX-Y|Y|-X/B-Y-(YY or XX): Fallen Barrage
+    - YY-XX-Y|Y|-A: Double Decker Combo
+
+  - YY-XXX-B: Stallion Stampede
+  - XX-YYY-B: Omelette Flip
+
+  - Aerial YYXX-X: Moonrise
+  - Aerial XXYY-Y: Rising Hurricane
+
+  Furthermore, the Skills menu now has indicators for moves with quick press-and-release inputs, such as Longitude and Latitude Slash (they are slow press indicators—keep an eye on the input animation!)
+
+#### 2. The Air Levels:
+  Utilizing the bottom two aerial moves or pressing Y/X on the dive kicks allows you to soar to a higher level... literally!
+  The Self Launcher allows YOU to execute higher-level aerial moves and maybe add traversing and platforming in the stages...
+
+#### 3. Combo Sets: 
+  ...Hm? Tired of having to unlock a bunch of moves over and over again?
+  Thanks to the Combo Set system (by yours truly), you can unlock multiple combos in one go! 
+  No more worrying about spending 180+ levels when you can unlock them all before you get to Cool Edge Night.
+
+#### 4. Miscellaneous Improvements:
+
+  Existing and upcoming features for this next major update!
+    - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
+    - Increased EXP absorption distance! Make the most of your EXP collection!
+    - Thanks to Starlight, the mod will get DLC Support for the XBOX 360 version!
+    - Only the main mod will be separated into X360 and PS3 versions for save compatibility.
+</details>
+
+------------
 ## v2.0 - Implementation of Combo Extensions & New Aerial Moves
 
 <details>
