@@ -59,10 +59,10 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 #### 4. Miscellaneous Improvements:
 
   Existing and upcoming features for this next major update!
-    - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
-    - Increased EXP absorption distance! Make the most of your EXP collection!
-    - Thanks to Starlight, the mod will get DLC Support for the XBOX 360 version!
-    - Only the main mod will be separated into X360 and PS3 versions for save compatibility.
+  - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
+  - Increased EXP absorption distance! Make the most of your EXP collection!
+  - Thanks to Starlight, the mod will get DLC Support for the XBOX 360 version!
+  - Only the main mod will be separated into X360 and PS3 versions for save compatibility.
 </details>
 
 ------------
