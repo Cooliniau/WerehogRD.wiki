@@ -3,7 +3,7 @@
 
 The Foreign Input System achieves the next step in Sonic Unleashed's combat system by introducing "foreign" or new transitional inputs, allowing players to switch between a pair of combos on the fly!
 
-[![Watch the video](https://img.youtube.com/vi/2K9qUvF5T/maxresdefault.jpg)](https://youtu.be/2K9qUvF5T)
+[![Watch the video](https://img.youtube.com/vi/2K9qUvF5T-c/maxresdefault.jpg)](https://youtu.be/2K9qUvF5T-c)
 
 [![Watch the video](https://img.youtube.com/vi/6TtobVV18hQ/maxresdefault.jpg)](https://youtu.be/6TtobVV18hQ)
 
