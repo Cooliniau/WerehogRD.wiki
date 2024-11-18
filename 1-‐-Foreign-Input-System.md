@@ -1,5 +1,5 @@
 # Mod 1: Foreign Input System
-## Members Involved - ini of Cooliniau, KingGalactix, BaconYum, NextinFRFX, Archie, Neco.Arc/KirbyKrew
+## Members Involved - ini of Cooliniau, KingGalactix, BaconYum, NextinFRFX, Archie, Neco.Arc/KirbyKrew, StarlightDX
 
 The Foreign Input System achieves the next step in Sonic Unleashed's combat system by introducing "foreign" or new transitional inputs, allowing players to switch between a pair of combos on the fly!
 
