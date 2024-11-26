@@ -34,16 +34,16 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 
   - YY-XX-Y-B: Knuckle Slam Combo
   - YY-XX-Y|Y|: Claw Toss
+    - YY-XX-Y|Y|-A: Double Decker Combo
     - YY-XX-Y|Y|-X: Vertical Gatling Gun
     - YY-XX-Y|Y|-B: Slanted Gatling Gun
     - YY-XX-Y|Y|-X/B-Y-(YY or XX): Fallen Barrage
-    - YY-XX-Y|Y|-A: Double Decker Combo
 
   - YY-XXX-B: Stallion Stampede
   - XX-YYY-B: Omelette Flip
 
   - Aerial YYXX-X: Moonrise
-  - Aerial XXYY-Y: Rising Hurricane
+  - Aerial XXYY-Y: Tsunami
 
   Furthermore, the Skills menu now has indicators for moves with quick press-and-release inputs, such as Longitude and Latitude Slash (they are slow press indicators—keep an eye on the input animation!)
 
