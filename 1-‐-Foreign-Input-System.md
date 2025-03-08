@@ -32,7 +32,7 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
   Experience some retro attacks from Sonic Unleashed's beta, thanks to Archxe and BaconYum!
   Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves:
 
-   *("| |" means Hold/Release)
+  *("| |" means Hold/Release)
   - YY-XX-Y-B: Knuckle Slam Combo
   - YY-XX-|Y|: Claw Toss
     - YY-XX-|Y|-A: Double Decker Combo
