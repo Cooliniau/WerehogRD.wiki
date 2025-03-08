@@ -33,11 +33,18 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
   Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves ("||" means Hold/Release):
 
   - YY-XX-Y-B: Knuckle Slam Combo
-  - YY-XX-Y|Y|: Claw Toss
-    - YY-XX-Y|Y|-A: Double Decker Combo
-    - YY-XX-Y|Y|-X: Vertical Gatling Gun
-    - YY-XX-Y|Y|-B: Slanted Gatling Gun
-    - YY-XX-Y|Y|-X/B-Y-(YY or XX): Fallen Barrage
+  - YY-XX-|Y|: Claw Toss
+    - YY-XX-|Y|-A: Double Decker Combo
+    - YY-XX-|Y|-X: Vertical Gatling Gun
+    - YY-XX-|Y|-B: Slanted Gatling Gun
+    - YY-XX-|Y|-X/B-Y-(YY or XX): Fallen Barrage
+    - <u>(NEW) Aerial YY-B: Flying Double Punch Crush (Knockback)</u>
+    - <u>(NEW) Were-Tornado + A: Storm Lift</u>
+    - <u>(NEW) XX-|X|: Typhoon Combo (Extended)</u>
+    - <u>(NEW) Hold/Press X + B: Egg Mixer</u>
+    - <u>(NEW) Hold/Press Y + B: Meteor Kick</u>
+    - <u>(NEW) YYY-XX-XX: Joint Strike Gambit</u>
+    - <u>(NEW) XXX-YY-YY: Cunning Curveball</u>
 
   - YY-XXX-B: Stallion Stampede
   - XX-YYY-B: Omelette Flip
@@ -70,6 +77,8 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
   - Fixed up the hit collision for Flying Double Punch Crush (Aerial YYA)
   - Donkey Kick Combo and Egg Scrambler's transitions are now optimized to less accidentally trigger the alternates. This is balance things out for UKS (Unleashed Knuckle Sandwich) and UWC (Unleashed Wild Combo)
   - All aerial combo FICs and FECs are now accessible through the Jump and Swing Ball combo routes.
+  - Alternate combo (Aerial) YY-B unlocks after Crescent Moon Strike. It acts like (Aerial) YYA but allows you to do Knockback like before.
+  - New combo route for Were-Tornado, leading to Self Launcher.
 </details>
 
 ------------
@@ -99,14 +108,14 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
  - (Aerial) XXXX-XA
  - (Aerial) YYYY-YA
 
-### Shield Mechanics
+### Shield Mechanics ("||" means Hold/Release)
 #### Werewhip into...
  - Feral Finishers (LB + LS Back + X > X or Y)
  - Werewheel Rush Finisher (LB + LS Back + X > B)
  - Sho-hog/claw-ken (LB + LS Back + X > A)
 #### Tricky Tornado Uppercut into...
- - 2nd Hurricane UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) X]
- - 1st SSC UI [(LB + LS Back + Y) > (Quick-Hold-&-Release) Y]
+ - 2nd Hurricane UI [(LB + LS Back + Y) > |X|]
+ - 1st SSC UI [(LB + LS Back + Y) > |Y|]
 
 ### The Double Axle Combo Divekick
  - Most aerial combos starting with X or Y can end in X or Y—the last input being the divekick
