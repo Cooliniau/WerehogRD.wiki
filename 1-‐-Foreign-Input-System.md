@@ -12,10 +12,10 @@ Foreign Input System achieves the next step in Sonic Unleashed's combat system b
 ------------
 
 ## FIS Terminology
- - "FI" = Foreign Input; inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
- - "UI" = Unique Input; inputs that contain the unique attacks/animations of a combo separate from the starting inputs.
- - "FIC" = Foreign Input Combo; combos that contain transitional (foreign) inputs
- - "FEC" = Foreign Exception Combo; combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts—usually more free-form compared to FICs.
+ - "FI" = Foreign Input—transition inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
+ - "UI" = Unique Input—inputs that contain the unique attacks/animations of a combo separate from the starting inputs.
+ - "FIC" = Foreign Input Combo—combos that contain transitional (foreign) inputs
+ - "FEC" = Foreign Exception Combo—combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts; they are usually more free-form compared to FICs.
    - Usually for the sake of visually completing an incomplete FIC, or for creating new combo strings.
 
 ------------
@@ -32,7 +32,7 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
   Experience some retro attacks from Sonic Unleashed's beta, thanks to Archxe and BaconYum!
   Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves:
 
-  *("| |" is a "Press & Release" Input—press for the 1st action, release for the 2nd!)
+  *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
   - YY-XX-Y-B: Knuckle Slam Combo
   - YY-XX-|Y|: Claw Toss
     - YY-XX-|Y|-A: Double Decker Combo
@@ -111,7 +111,7 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 
 ### Shield Mechanics
 #### Werewhip into...
- *("| |" is a "Press & Release" Input—press for the 1st action, release for the 2nd!)
+ *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
  - Feral Finishers (LB + LS Back + X > X or Y)
  - Werewheel Rush Finisher (LB + LS Back + X > B)
  - Sho-hog/claw-ken (LB + LS Back + X > A)
