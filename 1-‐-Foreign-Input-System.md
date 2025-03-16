@@ -382,9 +382,9 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
         - Alternatively, last "Y" input is for the SS Combo Finisher.
 
   - <u>*Potential* Foreign Inputs for FECs "ACSS-FDPC", "FDPC-ACSS", "ACSS-TC-HC" (Orbital Disk), and "FDPC-SS-CMS" (Full Moon)</u>
-    - ACSS-FDPC into FDPC-SS-CMS
+    - ACSS-FDPC into FDPC-SS-CMS (Full Moon)
       - XX-A-(Y-XX-A or Y)
-    - FDPC-ACSS into ACSS-TC-HC
+    - FDPC-ACSS into ACSS-TC-HC (Orbital Disk)
       - YY-A-(X-YY-A or X)
     - Swapping between ACSS-TC-HC (Orbital Disk) and FDPC-SS-CMS (Full Moon)
       - XX-A-X-Y(X)-A or (Y)
