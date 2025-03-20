@@ -173,11 +173,11 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
     - |XX-Y(XX)|
     - |XX-Y(X)Y|
     - |*XX-YY(X)|
-      - FIC can be done normally until after unlocking UWC—which then "Press X" will be "Quick Press-and-Release X"
+
   - Wereclap to Donkey Kick Finisher
     - |XXX-Y(X)|
+
   - Double Axle to Egg Scrambler Finisher
-  
     - YYY-X(Y)
 
 **Set 2 - *Inverse* Pairs**
