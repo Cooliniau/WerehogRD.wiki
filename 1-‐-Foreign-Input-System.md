@@ -189,10 +189,9 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 - <u>Foreign Input Combos</u>
   - Egg Scrambler to Donkey Kick
     - |XX-Y(XX)|
-  
     - |XX-Y(X)Y|
-  
     - |*XX-YY(X)|
+      - FIC can be done normally until after unlocking UWC—which then "Press X" will be "Quick Press-and-Release X"
   
   - Donkey Kick to Egg Scrambler
     - YY-X(YY)
