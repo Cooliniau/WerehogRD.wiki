@@ -20,117 +20,6 @@ Foreign Input System achieves the next step in Sonic Unleashed's combat system b
 
 ------------
 
-## v3.0 - Implementation of Beta Attacks & the Air Levels
-
-<details>
-<summary>Elevate your mind and your combo play with ver3.0 of FIS!
-With the additions of Beta Attacks and the Air Levels—let's see where you can go.</summary>
-
-### What to Explore...
-#### 1. The Beta Attacks
-
-  Experience some retro attacks from Sonic Unleashed's beta, thanks to Archxe and BaconYum!
-  Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves:
-
-  *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
-  - YY-XX-Y-B: Knuckle Slam Combo
-  - YY-XX-|Y|: Claw Toss
-    - YY-XX-|Y|-A: Double Decker Combo
-    - YY-XX-|Y|-X: Vertical Gatling Gun
-    - YY-XX-|Y|-B: Slanted Gatling Gun
-    - YY-XX-|Y|-X/B-Y-(YY or XX): Fallen Barrage
-    - <u>(NEW) Aerial YY-B: Flying Double Punch Crush (Knockback)</u>
-    - <u>(NEW) Were-Tornado + A: Storm Lift</u>
-    - <u>(NEW) XX-|X|: Typhoon Combo (Extended)</u>
-    - <u>(NEW) Hold/Press X + B: Egg Mixer</u>
-    - <u>(NEW) Hold/Press Y + B: Meteor Kick</u>
-    - <u>(NEW) YYY-XX-XX: Joint Strike Gambit</u>
-    - <u>(NEW) XXX-YY-YY: Cunning Curveball</u>
-
-  - YY-XXX-B: Stallion Stampede
-  - XX-YYY-B: Omelette Flip
-
-  - Aerial YYXX-X: Moonrise
-  - Aerial XXYY-Y: Tsunami
-
-  Furthermore, the Skills menu now has indicators for moves with quick press-and-release inputs, such as Longitude and Latitude Slash (they are slow press indicators—keep an eye on the input animation!)
-
-#### 2. The Air Levels:
-  Utilizing the bottom two aerial moves or pressing Y/X on the dive kicks allows you to soar to a higher level... literally!
-  The Self Launcher allows YOU to execute higher-level aerial moves and maybe add traversing and platforming in the stages...
-
-#### 3. Combo Sets: 
-  ...Hm? Tired of having to unlock a bunch of moves over and over again?
-  Thanks to the Combo Set system (by yours truly), you can unlock multiple combos in one go! 
-  No more worrying about spending 180+ levels when you can unlock them all before you get to Cool Edge Night.
-
-#### 4. Miscellaneous Improvements:
-
-  Existing and upcoming features for this next major update!
-  - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
-  - The main mod is separated into X360 and PS3 versions for save compatibility.
-  - EXP absorption distance has been increased! Make the most of your EXP collection!
-  - Thanks to Starlight, the mod has received DLC Support for ver3.0 XBOX 360 version, Combo Transitions Only, and Harder Enemies Addon). [Refer to this tutorial link for DLC mod installation.](https://gamebanana.com/tuts/17786)
-  - Also thanks to Starlight, a new Combo Practice Arena for you to peacefully improve your combo play!
-  - Backward Compatibility for version 1.0 and 2.0. You can finally access refined, past versions of FIS for your enhanced enjoyment!
-  - Divekicks are now triggered by quickly holding and releasing the A Button, commonly found in Finishers.
-  - Larger hitbox for the Punch Barrage of Unleashed Knuckle Sandwich (YY-XX-YY-(X)X)
-  - Fixed up the hit collision for Flying Double Punch Crush (Aerial YYA)
-  - Donkey Kick Combo and Egg Scrambler's transitions are now optimized to less accidentally trigger the alternates. This is balance things out for UKS (Unleashed Knuckle Sandwich) and UWC (Unleashed Wild Combo)
-  - All aerial combo FICs and FECs are now accessible through the Jump and Swing Ball combo routes.
-  - Alternate combo (Aerial) YY-B unlocks after Crescent Moon Strike. It acts like (Aerial) YYA but allows you to do Knockback like before.
-  - New combo route for Were-Tornado, leading to Self Launcher.
-</details>
-
-------------
-## v2.0 - Implementation of Combo Extensions & New Aerial Moves
-
-<details>
-<summary>The newest update of Foreign Input System consists of...</summary>
-
-### Wild Extenders:
-#### Straight/Hook Attacks
- - Double Kick > Double Axle (YXX-XX)
- - Rolling Kick > Wereclap (XYY-YY)
- - [v2.1] Feral Wild Whirl > Egg Scrambler (XXX-XX-B-YY)
-   - _[v2.0] Feral Wild Whirl > Were-Tornado_
- - [v2.1] Feral Were-hammer > Donkey Kick (YYY-YY-B-XX)
-   - _[v2.0] Feral Were-hammer > Missile Punch_
- - [v2.1] Werewheel Rush > Missile Punch (YYYY-XXX-B)
- - [v2.1] Earthshaker > Were-Tornado (XXXX-YYY-B)
-
-#### Special Attacks
- - Wereclaw Charge > Werewheel Rush (Dash + Y > Mash Y)
- - Triple Wild Claw > Earthshaker (Dash + X > Mash X)
-
-#### Aerial Attacks
- - (Aerial) YYA-Y-XX-A/Y
- - (Aerial) XXA-X-YY-A/X
- - (Aerial) XXXX-XA
- - (Aerial) YYYY-YA
-
-### Shield Mechanics
-#### Werewhip into...
- *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
- - Feral Finishers (LB + LS Back + X > X or Y)
- - Werewheel Rush Finisher (LB + LS Back + X > B)
- - Sho-hog/claw-ken (LB + LS Back + X > A)
-#### Tricky Tornado Uppercut into...
- - 2nd Hurricane UI [(LB + LS Back + Y) > |X|]
- - 1st SSC UI [(LB + LS Back + Y) > |Y|]
-
-### The Double Axle Combo Divekick
- - Most aerial combos starting with X or Y can end in X or Y—the last input being the divekick
-  - XXA and YYA don't have a direct divekick transition, but have a workaround via Typhoon and Shooting Star
- -  Can also be performed as a Finisher FI for UKS-to-UWC
-
-### New Aerial Options!
- - **All** launchers can transition into Aerial version of Spinning Needle and Were-Rush by quick-hold-&-release of A or B respectively.
-   - The timing can be tricky, so make sure to at LEAST hold the button during the launcher animation itself and then release during the end of it !!
-</details>
-
-------------
-
 ## v1.0 - Input List & Documentation
 
 <details>
@@ -391,4 +280,116 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
     - Swapping between FDPC-SS-CMS (Full Moon) and ACSS-TC-HC (Orbital Disk)
       - YY-A-Y-X(Y)-A or (X)
       - YY-A-Y-X(Y)-A or Y
+</details>
+
+------------
+
+## v2.0 - Implementation of Combo Extensions & New Aerial Moves
+
+<details>
+<summary>The newest update of Foreign Input System consists of...</summary>
+
+### Wild Extenders:
+#### Straight/Hook Attacks
+ - Double Kick > Double Axle (YXX-XX)
+ - Rolling Kick > Wereclap (XYY-YY)
+ - [v2.1] Feral Wild Whirl > Egg Scrambler (XXX-XX-B-YY)
+   - _[v2.0] Feral Wild Whirl > Were-Tornado_
+ - [v2.1] Feral Were-hammer > Donkey Kick (YYY-YY-B-XX)
+   - _[v2.0] Feral Were-hammer > Missile Punch_
+ - [v2.1] Werewheel Rush > Missile Punch (YYYY-XXX-B)
+ - [v2.1] Earthshaker > Were-Tornado (XXXX-YYY-B)
+
+#### Special Attacks
+ - Wereclaw Charge > Werewheel Rush (Dash + Y > Mash Y)
+ - Triple Wild Claw > Earthshaker (Dash + X > Mash X)
+
+#### Aerial Attacks
+ - (Aerial) YYA-Y-XX-A/Y
+ - (Aerial) XXA-X-YY-A/X
+ - (Aerial) XXXX-XA
+ - (Aerial) YYYY-YA
+
+### Shield Mechanics
+#### Werewhip into...
+ *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
+ - Feral Finishers (LB + LS Back + X > X or Y)
+ - Werewheel Rush Finisher (LB + LS Back + X > B)
+ - Sho-hog/claw-ken (LB + LS Back + X > A)
+#### Tricky Tornado Uppercut into...
+ - 2nd Hurricane UI [(LB + LS Back + Y) > |X|]
+ - 1st SSC UI [(LB + LS Back + Y) > |Y|]
+
+### The Double Axle Combo Divekick
+ - Most aerial combos starting with X or Y can end in X or Y—the last input being the divekick
+  - XXA and YYA don't have a direct divekick transition, but have a workaround via Typhoon and Shooting Star
+ -  Can also be performed as a Finisher FI for UKS-to-UWC
+
+### New Aerial Options!
+ - **All** launchers can transition into Aerial version of Spinning Needle and Were-Rush by quick-hold-&-release of A or B respectively.
+   - The timing can be tricky, so make sure to at LEAST hold the button during the launcher animation itself and then release during the end of it !!
+</details>
+
+------------
+
+## v3.0 - Implementation of Beta Attacks & the Air Levels
+
+<details>
+<summary>Elevate your mind and your combo play with ver3.0 of FIS!
+With the additions of Beta Attacks and the Air Levels—let's see where you can go.</summary>
+
+### What to Explore...
+#### 1. The Beta Attacks
+
+  Experience some retro attacks from Sonic Unleashed's beta, thanks to Archxe and BaconYum!
+  Self Launcher, Gatling Guns, and an Aerail Werewhip! Here are some combos with retro moves:
+
+  *("| |" is a "Hold & Release" Input—press for the 1st action, release for the 2nd!)
+  - YY-XX-Y-B: Knuckle Slam Combo
+  - YY-XX-|Y|: Claw Toss
+    - YY-XX-|Y|-A: Double Decker Combo
+    - YY-XX-|Y|-X: Vertical Gatling Gun
+    - YY-XX-|Y|-B: Slanted Gatling Gun
+    - YY-XX-|Y|-X/B-Y-(YY or XX): Fallen Barrage
+    - <u>(NEW) Aerial YY-B: Flying Double Punch Crush (Knockback)</u>
+    - <u>(NEW) Were-Tornado + A: Storm Lift</u>
+    - <u>(NEW) XX-|X|: Typhoon Combo (Extended)</u>
+    - <u>(NEW) Hold/Press X + B: Egg Mixer</u>
+    - <u>(NEW) Hold/Press Y + B: Meteor Kick</u>
+    - <u>(NEW) YYY-XX-XX: Joint Strike Gambit</u>
+    - <u>(NEW) XXX-YY-YY: Cunning Curveball</u>
+
+  - YY-XXX-B: Stallion Stampede
+  - XX-YYY-B: Omelette Flip
+
+  - Aerial YYXX-X: Moonrise
+  - Aerial XXYY-Y: Tsunami
+
+  Furthermore, the Skills menu now has indicators for moves with quick press-and-release inputs, such as Longitude and Latitude Slash (they are slow press indicators—keep an eye on the input animation!)
+
+#### 2. The Air Levels:
+  Utilizing the bottom two aerial moves or pressing Y/X on the dive kicks allows you to soar to a higher level... literally!
+  The Self Launcher allows YOU to execute higher-level aerial moves and maybe add traversing and platforming in the stages...
+
+#### 3. Combo Sets: 
+  ...Hm? Tired of having to unlock a bunch of moves over and over again?
+  Thanks to the Combo Set system (by yours truly), you can unlock multiple combos in one go! 
+  No more worrying about spending 180+ levels when you can unlock them all before you get to Cool Edge Night.
+
+#### 4. Miscellaneous Improvements:
+
+  Existing and upcoming features for this next major update!
+  - A return to SU Refined's movement adjustments, with tighter controls, higher jumps, and faster dashes!
+  - The main mod is separated into X360 and PS3 versions for save compatibility.
+  - EXP absorption distance has been increased! Make the most of your EXP collection!
+  - Thanks to Starlight, the mod has received DLC Support for ver3.0 XBOX 360 version, Combo Transitions Only, and Harder Enemies Addon). [Refer to this tutorial link for DLC mod installation.](https://gamebanana.com/tuts/17786)
+  - Also thanks to Starlight, a new Combo Practice Arena for you to peacefully improve your combo play!
+  - Backward Compatibility for version 1.0 and 2.0. You can finally access refined, past versions of FIS for your enhanced enjoyment!
+  - Divekicks are now triggered by quickly holding and releasing the A Button, commonly found in Finishers.
+  - Larger hitbox for the Punch Barrage of Unleashed Knuckle Sandwich (YY-XX-YY-(X)X)
+  - Fixed up the hit collision for Flying Double Punch Crush (Aerial YYA)
+  - Donkey Kick Combo and Egg Scrambler's transitions are now optimized to less accidentally trigger the alternates. This is balance things out for UKS (Unleashed Knuckle Sandwich) and UWC (Unleashed Wild Combo)
+  - All aerial combo FICs and FECs are now accessible through the Jump and Swing Ball combo routes.
+  - Alternate combo (Aerial) YY-B unlocks after Crescent Moon Strike. It acts like (Aerial) YYA but allows you to do Knockback like before.
+  - New combo route for Were-Tornado, leading to Self Launcher.
 </details>
