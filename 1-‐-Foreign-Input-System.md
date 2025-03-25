@@ -14,8 +14,8 @@ Foreign Input System achieves the next step in Sonic Unleashed's combat system b
 ## FIS Terminology
  - "FI" = Foreign Input—transition inputs that do not exist in the combo sequences of vanilla Sonic Unleashed.
  - "UI" = Unique Input—inputs that contain the unique attacks/animations of a combo, separate from the starting inputs.
+   - Example: "( )" are the starting inputs, "[ ]" are the unique inputs...
    - Rolling Kick = (X)-[YY], Egg Scrambler = (XX)-[YYY], Unleashed Wild Combo = (XXYY)-[XXYY]
-   - "( )" are the starting inputs, "[ ]" are the unique inputs.
  - "FIC" = Foreign Input Combo—combo strings that contain transitional (foreign) inputs
  - "FEC" = Foreign Exception Combo—combos that are either customized with a mish-mash of different attack inputs/animations from existing combos, or extend beyond conventional input amounts; they are usually more free-form compared to FICs.
    - Usually for the sake of visually completing an incomplete FIC, or for creating new combo strings.
