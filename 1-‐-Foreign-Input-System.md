@@ -397,3 +397,79 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
   - Alternate combo (Aerial) YY-B unlocks after Crescent Moon Strike. It acts like (Aerial) YYA but allows you to do Knockback like before.
   - New combo route for Were-Tornado, leading to Self Launcher.
 </details>
+
+------------
+
+## v3.0 Phase 2 - Integration of Custom Attacks & Global Grab Functionality
+
+<details>
+<summary>Release your limits with the 2nd Phase of FIS ver3.0.
+You now have access to Custom Attacks & a Global Grab—rock your potential once again!</summary>
+
+# RELEASE YOUR LIMITS WITH FOREIGN INPUT SYSTEM: VERSION 3, PHASE 2 #
+Experience the new world of custom attacks for Sonic Unleashed's 17th anniversary! Witness Foreign Input System in the most polished state since Version 1.0!
+
+### 1. Custom Attacks:
+Fully custom combos have entered the fray of Werehog combos, letting players bare witness to a new age of SU combat systems (We're aware of a recent UR mod which does that)! (Text in * means not in skills menu, text in || means hold/release)
+
+- Y-XX-B: Breaker Strike (also with YYY-XX-B# and XXX-YY-B#)
+- YY-XX-Y-B-BB: Rotary Strike*
+- YY-XX-Y-B-XX: Anterior Strike*
+- YY-XX-YY-X-B: Falling Shotgun
+- YY-XX-YY-XX-BB-A: Dragoon's Doom
+
+- XX-YY-XX-B: Swift Cyclone
+- XX-YY-XX-B-A: Aerial Sweep
+- XX-YY-XX-BB: Swift Hailstorm
+- XX-YY-XX-Y-B: Wild Hailstorm
+ - XX-YY-XX-Y-B-Y: Storm's End#
+ - XX-YY-XX-Y-B-A: Meteorite Crash
+- XX-YY-XX-YY-B: Phoenix Ascent (Also with XXXX-YYYY-B* and YYYY-XXXX-B*)
+
+- YYY-|B|: Screwdrive Kick
+- XXX-|B|: Were-Shot 
+- Divekick has new paths:
+  - Divekick-Y = Self Launcher 
+  - Divekick-X = Screwdrive Kick
+  - Divekick-A = Diving Bodypress
+  - Divekick-B = Were-Shot
+
+### 2. Aerial Combo Grabs:
+Thanks to observations of the Preview Build of Sonic Unleashed, you can grab onto ledges, bars, columns, etc. after doing jump aerial combos! The diversity of Werehog platforming and combat has only increased!
+
+### 3. Harder Enemies Addon Revamp
+Harder Enemies Addon has been rebuilt from the ground up to create balanced but difficult enemy challenges (NOTE: NOT COMPATIBLE WITH BALANCED SCORE ADDON OR COMBAT TRAINING ARENA):
+- Hard Mode adjusts enemies based on their attack ratios, guard/dodge rates, attack detection, reactions to attack types, and other behavioral changes.
+- Expert Mode (Normal) has Hard Mode changes + add health, strength, EXP, and attack number adjustments! It also includes new Boss improvements and challenges.
+  - Dark Gaia Phoenix now has progressively faster Homing Feathers and longer Shotgun Feathers
+  - Dark Moray shoots more ice spikes
+  - Dark Guardian has more health and attack damge but longer downtime. (Sadly, I couldn't modify his health thresholds)
+  - Egg Dragoon has expanded attack damage, range, mobility, etc. (I couldn't modify the Egg Fighters, though)
+
+### 4. Balanced Score Addon
+This new mode seperately allows for balanced hit counter and critical attack scores, allowing for more varied gameplay and incentives to use combos and QTEs together. (NOTE: NOT COMPATIBLE WITH HARD ENEMIES ADDON OR COMBAT PRACTICE ARENA)
+- Enhanced (Normal) offers just the changes of Hit Counter/CA Score
+- Enhanced (Hard/Expert) offers those Hit Counter/CA Score changes + their difficulty increases + higher rank requirements for certain stages.
+
+### 5. Miscellaneous Changes, Combo Improvements, and Bug Fixes
+- Claw Toss has been remapped to to YY-XX-Y-B instead of YY-XX-Y-|Y|, while Knuckle Slam Combo has been set to YY-XX-YY-B
+- Dive Kick has improved targetting, to a nearly accurate degree
+- Flying Needle and Aerial Rush have been remapped Aerial Y-A/X-A and Y-B/X-B for significantly more consistent execution.
+- Flying Needle Attack now also has multi-hit!
+- 'Movement' option now has better walking progression for tighter platforming, higher and farther jump height/distance, increased grabbing range, and maintains existing improvements.
+- Combat Training Arena has fixes to navmesh and water tags, hopefully improving enemy pathing and the small bug with no water splashing.
+- Fixed inconsistencies with inputs for Joint Strike Gambit (YYY-XX-XX)
+- Fixed inconsistencies with inputs for Aerial Sweep (XX-YY-XX-B-A)
+- Crescent Moon Strike (YY-XX-A) and Hurricane Combo (XX-YY-A) now have their alternative finishers set to B, while removing some unnecessary ones.
+- Redid the Launcher FEC for UWC to use V-Wild Whirl
+- Fix the unlock levels for Aerial Sweep for FIS MAIN
+- Removed the Health changes in DLC for Expert Mode (HEA and BScore)
+- Fixed score issues in Expert Mode, Balanced Score
+- Improved the behaviour and reaction of Medium Enemies, no longer attack when doing the basic attacks. They will attack certain finishers, so you can't spam the same moves the whole time.
+- Other misc. changes and fixes.
+- Fixed CTO issues for V3 Phase 1 and 2, where the early form of Were-Hammer was broken (no fourth input)
+- Removed the armed slam-down's forward movement for Fallen Barrage, allowing for a consistent punch barrage.
+- Fixed the multi-hitbox of Flying Needle Attack
+- Other miscellaneous fixes that I forgot to mention.
+
+<details>
