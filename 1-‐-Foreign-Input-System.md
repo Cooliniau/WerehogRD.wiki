@@ -406,10 +406,10 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 <summary>Release your limits with the 2nd Phase of FIS ver3.0.
 You now have access to Custom Attacks & a Global Grab—rock your potential once again!</summary>
 
-# RELEASE YOUR LIMITS WITH FOREIGN INPUT SYSTEM: VERSION 3, PHASE 2 #
+### RELEASE YOUR LIMITS WITH FOREIGN INPUT SYSTEM: VERSION 3, PHASE 2 #
 Experience the new world of custom attacks for Sonic Unleashed's 17th anniversary! Witness Foreign Input System in the most polished state since Version 1.0!
 
-### 1. Custom Attacks:
+#### 1. Custom Attacks:
 Fully custom combos have entered the fray of Werehog combos, letting players bare witness to a new age of SU combat systems (We're aware of a recent UR mod which does that)! (Text in * means not in skills menu, text in || means hold/release)
 
 - Y-XX-B: Breaker Strike (also with YYY-XX-B# and XXX-YY-B#)
@@ -434,10 +434,10 @@ Fully custom combos have entered the fray of Werehog combos, letting players bar
   - Divekick-A = Diving Bodypress
   - Divekick-B = Were-Shot
 
-### 2. Aerial Combo Grabs:
+#### 2. Aerial Combo Grabs:
 Thanks to observations of the Preview Build of Sonic Unleashed, you can grab onto ledges, bars, columns, etc. after doing jump aerial combos! The diversity of Werehog platforming and combat has only increased!
 
-### 3. Harder Enemies Addon Revamp
+#### 3. Harder Enemies Addon Revamp
 Harder Enemies Addon has been rebuilt from the ground up to create balanced but difficult enemy challenges (NOTE: NOT COMPATIBLE WITH BALANCED SCORE ADDON OR COMBAT TRAINING ARENA):
 - Hard Mode adjusts enemies based on their attack ratios, guard/dodge rates, attack detection, reactions to attack types, and other behavioral changes.
 - Expert Mode (Normal) has Hard Mode changes + add health, strength, EXP, and attack number adjustments! It also includes new Boss improvements and challenges.
@@ -446,12 +446,12 @@ Harder Enemies Addon has been rebuilt from the ground up to create balanced but 
   - Dark Guardian has more health and attack damge but longer downtime. (Sadly, I couldn't modify his health thresholds)
   - Egg Dragoon has expanded attack damage, range, mobility, etc. (I couldn't modify the Egg Fighters, though)
 
-### 4. Balanced Score Addon
+#### 4. Balanced Score Addon
 This new mode seperately allows for balanced hit counter and critical attack scores, allowing for more varied gameplay and incentives to use combos and QTEs together. (NOTE: NOT COMPATIBLE WITH HARD ENEMIES ADDON OR COMBAT PRACTICE ARENA)
 - Enhanced (Normal) offers just the changes of Hit Counter/CA Score
 - Enhanced (Hard/Expert) offers those Hit Counter/CA Score changes + their difficulty increases + higher rank requirements for certain stages.
 
-### 5. Miscellaneous Changes, Combo Improvements, and Bug Fixes
+#### 5. Miscellaneous Changes, Combo Improvements, and Bug Fixes
 - Claw Toss has been remapped to to YY-XX-Y-B instead of YY-XX-Y-|Y|, while Knuckle Slam Combo has been set to YY-XX-YY-B
 - Dive Kick has improved targetting, to a nearly accurate degree
 - Flying Needle and Aerial Rush have been remapped Aerial Y-A/X-A and Y-B/X-B for significantly more consistent execution.
