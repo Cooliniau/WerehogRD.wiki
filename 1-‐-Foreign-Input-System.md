@@ -406,7 +406,7 @@ With the additions of Beta Attacks and the Air Levels—let's see where you can 
 <summary>Release your limits with the 2nd Phase of FIS ver3.0.
 You now have access to Custom Attacks & a Global Grab—rock your potential once again!</summary>
 
-### RELEASE YOUR LIMITS WITH FOREIGN INPUT SYSTEM: VERSION 3, PHASE 2 #
+### What's new...
 Experience the new world of custom attacks for Sonic Unleashed's 17th anniversary! Witness Foreign Input System in the most polished state since Version 1.0!
 
 #### 1. Custom Attacks:
