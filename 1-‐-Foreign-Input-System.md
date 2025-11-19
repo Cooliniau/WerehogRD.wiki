@@ -471,4 +471,3 @@ This new mode seperately allows for balanced hit counter and critical attack sco
 - Removed the armed slam-down's forward movement for Fallen Barrage, allowing for a consistent punch barrage.
 - Fixed the multi-hitbox of Flying Needle Attack
 - Other miscellaneous fixes that I forgot to mention.
-<details>
