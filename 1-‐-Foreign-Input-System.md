@@ -481,11 +481,7 @@ This new mode seperately allows for balanced hit counter and critical attack sco
 
 <details>
 <summary>Unleash the bullet with the 2nd Anniversary Update of FIS, with ver3.6!
-Quick-Starts & True Held Inputs refine your flow, and the Axle Shot Network is now LIVE.
-
-
-The Ricochet, Traversal, and Lesser/Greater Unleash States are now yours to comes to grips with...
-Give it your best shot.</summary>
+Quick-Starts & True Held Inputs refine your flow, and the Axle Shot Network is now LIVE. Give it your best shot!</summary>
 
 ### What's new...
 Werehog R&D introduces the 2nd Anniversary update of Foreign Input System... Version 3.6!
@@ -523,7 +519,14 @@ The Axle Shot Network (ASN) is an *offensive & evasive mobility subsystem* made 
   
   - Air Level 2 (Self-Launch after a prior Launcher) can only do Axle Dive with both "A" and "B".
 
+<u>***Disclaimer:***</u>
+All of the footage presented here are produced from *earlier builds* of ASN—as such, any inconsistencies between this and the GameBanana release ***should be expected***. Treat what you see here as examples of what to at least look out for when learning ASN. - ini
+
+---
+
 ### Ricochet System
+
+https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp
 
 Performing the Axle Homing Shot will send you straight into the Ricochet System.
 Inputs for each Axle Ricochet bounce are as follows:
