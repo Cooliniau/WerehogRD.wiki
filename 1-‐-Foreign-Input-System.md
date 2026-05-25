@@ -494,6 +494,9 @@ Quick Starts are Werehog R&D's solution to minimizing end-lag for combo finisher
 True Held Inputs now replace the original "Release Inputs", allowing for better timing of such combos (i.e. Longitude Slash) without the misinputs caused by Release Inputs.
 
 #### 3. **<u>The Axle Shot Network</u>, by ini of Cooliniau**
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/ASN-Logo_Night.png"></img>
+
 The Axle Shot Network (ASN) is an *offensive & evasive mobility subsystem* made within <u>***Foreign Input System***</u>—which focused on expanding the combo capabilities of the Werehog. These two elements are showcased with the **Ricochet System** & **Axle Traversal System** respectively: the former leading to pinball-esque attacks, and the latter leading to a different means of on-field & in-combat traversal.
 
 ### Ways to access ASN...
@@ -525,8 +528,7 @@ All of the footage presented here are produced from *earlier builds* of ASN—as
 ---
 
 ### Ricochet System
-
-[![Watch the video](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)
+[![Watch](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)
 
 Performing the Axle Homing Shot will send you straight into the Ricochet System.
 Inputs for each Axle Ricochet bounce are as follows:
@@ -534,6 +536,8 @@ Inputs for each Axle Ricochet bounce are as follows:
 ##### ***Ricochet Lv. 1*** - If you bounce *once*, on-hit:
 
 (*UI = Unique Input)
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys-Lv1.webp" width="427" height="240" autoplay loop></img>
 
 - Y / Triangle = 1st UI Flying Double Punch
   
@@ -554,6 +558,8 @@ Inputs for each Axle Ricochet bounce are as follows:
 [Camera will **zoom out**.]
 
 (*UI = Unique Input)
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys-Lv2.webp" width="427" height="240" autoplay loop></img>
 
 - Y / Triangle = 1st UI Shooting Star
   
@@ -584,6 +590,8 @@ Inputs for each Axle Ricochet bounce are as follows:
 
 (*UI = Unique Input)
 
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys-Lv3.webp" width="427" height="240" autoplay loop></img>
+
 - Y / Triangle = Axle Dive Lv. 2
   
 - X / Square = 1st UI Typhoon
@@ -613,6 +621,8 @@ Inputs for each Axle Ricochet bounce are as follows:
   
 
 ### Axle Traversal System
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys1.webp" width="640" height="360" autoplay loop></img>
 
 If the Axle Homing Shot ever misses its foe(s), or if you see a slide on the ground...
 You can expect to go into the Axle Traversal System (ATS).
@@ -656,6 +666,9 @@ You can expect to go into the Axle Traversal System (ATS).
   - There may be instances during combat / exploration where the Werehog would go into free-fall during the Dive-Kick via sliding off an enemy's model or oddly-sized object collision...
     
     - Unfortunately, that is one of many weird quirks with Sonic Unleashed I wish we could do without LOL.
+    
+    <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys2.webp" width="427" height="240" autoplay loop></img>
+
 - The Axle Slide in of itself also has a few options for the X / Square, Y / Triangle, and B / Cross inputs:
   
   - Y / Triangle = 1st UI Rolling Kick
@@ -676,6 +689,8 @@ You can expect to go into the Axle Traversal System (ATS).
 **While in the Axle Traversal System [ATS], here's how you can go into the Ricochet System from there:**
 (The following must be done during an *Axle Slash*, which is "X / Square, Y / Triangle, or B / Circle" after doing an Axle Jump)
 
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys-Combos3.webp" width="427" height="240"></img>
+
 - Pressing "A / Cross" during the Axle Slash leads to an Axle Homing Shot.
   
   - Pressing "A / Cross" (Axle Homing Shot / AHS) or "B / Circle" (Ricochet Kick / RK) after the 2nd unique input (UI) of Crossing Windmill will get you into Axle Ricochet, if connected.
@@ -685,26 +700,35 @@ You can expect to go into the Axle Traversal System (ATS).
       - AHS: X*-X-X-A / Sqr >> Sqr >> Sqr >> Crs
         
       - RK: X*-X-X-B / Sqr >> Sqr >> Sqr >> Circ
+
+      <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys-Combos1.webp" width="320" height="180"></img>
         
   - Pressing "A / Cross" (Axle Dive) or "B / Circle" (Ricochet Kick) after the 2nd UI of Rising Sweep will get you into Axle Ricochet, if connected.
     
     - Rising Sweep (*w/ Axle Slash):
       
-      - Rising Sweep (*w/ Axle Slash):
-        
-        - AHS: Y*-Y-Y-A / Tri >> Tri >> Tri >> Crs
+      - AHS: Y*-Y-Y-A / Tri >> Tri >> Tri >> Crs
+
           - Holding "A" during the later part of the 2nd UI leads to Axle Dive Lv. 2
-        - RK: Y*-Y-Y-B / Tri >> Tri >> Tri >> Circ
+
+      - RK: Y*-Y-Y-B / Tri >> Tri >> Tri >> Circ
+
+      <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys-Combos2.webp" width="320" height="180"></img>
+
   - Pressing "B / Circle" after the Axle Slash will activate the Ricochet Kick—if it connects, you will be in Axle Ricochet.
     
 
 ### Lesser Unleash State & Greater Unleash State
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-2.webp" width="640" height="360"></img>
 
 Now, when going into Unleash Mode, there are two states to concern yourself with: Lesser & Greater Unleash.
 
 Simply put:
 
 - <u>*Lesser Unleash*</u> is slower, yet has access to Axle Traversal combos that CAN send you into Greater Unleash.
+
+  <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-1.webp" width="427" height="240"></img>
   
   - Axle Homing Shot Mode, after **on-hit Ricochet:**
     
@@ -733,11 +757,13 @@ Simply put:
       - Continuously mashing Y will lead to a slightly longer Multi-Kick Pause...
         - During this Pause, *ALL buttons* lead back to a regular Axle Homing Shot.
         - If you manage to land this Multi-Kick on an enemy, it leads to the same on-hit outcome as SSK.
+
     - X / Square = Crossing Windmill
       
       - Continuously mashing X will lead to a slightly longer Multi-Kick Pause...
         - During this Pause, only the "A" and "B" buttons are available—both lead back to a regular Axle Homing Shot.
         - If you manage to land this Multi-Kick on an enemy, it leads to the same on-hit outcome as SSK.
+
     - A / Cross = Lesser Axle Shot (Forwards)
       
     - B / Circle = State Switch Kick
@@ -746,19 +772,24 @@ Simply put:
       - If connected with an enemy, the game will slow down temporarily (not always constant if you're fast enough) & your Axle Shot options will upgrade in 2x speed.
       - Multi-Kick acts as a chance to refresh Greater Unleash w/ the SSK.
       - Acts as <u>Slide-less</u> "Axle Traversal" on-landing.
+
 - <u>***Greater Unleash***</u> is *VERY* fast, very easy to lose & has no access to Axle Traversal attacks.
-  
+
+  <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-3.webp" width="427" height="240" autoplay loop></img>
+
   - Axle Homing Shot Mode, after <u>**on-hit State Switch Kick**</u>:
     
     - Y / Triangle = Unleashed Axle Dive Lv. 2
       
       - Has a camera & game speed indicator on-hit.
       - Hitting Y activates the 2nd UI of Rising Sweep, saving an extra input.
+
     - X / Square = Greater Unleash Kick
       
       - Is steeper in verticality & faster than the State Switch Kick.
       - If connected with an enemy, you will maintain Greater Unleash w/ no slo-mo (has camera zoom out for indication).
       - Multi-Kick acts as a chance to refresh Greater Unleash w/ the SSK.
+
     - A / Cross = Greater Axle Shot (Forwards)
       
     - B / Circle = Greater Axle Shot (Backwards)
