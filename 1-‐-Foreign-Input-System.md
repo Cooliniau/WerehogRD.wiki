@@ -496,27 +496,24 @@ Quick Starts are Werehog R&D's solution to minimizing end-lag for combo finisher
 #### 2. Held Inputs
 True Held Inputs now replace the original "Release Inputs", allowing for better timing of such combos (i.e. Longitude Slash) without the misinputs caused by Release Inputs.
 
-#### 3. The Axle Shot Network
-
-# **<u>The Axle Shot Network</u>, by ini of Cooliniau**
-
+#### 3. **<u>The Axle Shot Network</u>, by ini of Cooliniau**
 The Axle Shot Network (ASN) is an *offensive & evasive mobility subsystem* made within <u>***Foreign Input System***</u>—which focused on expanding the combo capabilities of the Werehog. These two elements are showcased with the **Ricochet System** & **Axle Traversal System** respectively: the former leading to pinball-esque attacks, and the latter leading to a different means of on-field & in-combat traversal.
 
 ### Ways to access ASN...
 
-**"[[ ]]" means hold; usually during the on-going attack animation, however the timing can vary!*
+**"[ ]" means hold; usually during the on-going attack animation, however the timing can vary!*
 
 **(Base & Unleash) While in combos:**
 
-- Double Axle Combo: YYY-X-[[A]]
+- Double Axle Combo: YYY-X-[A]
   
-  - PlayStation: Tri-Tri-Tri >> Sqr >> [[Crs]]
-- Tricky Tornado Uppercut: (LB + LS Back + Y) -> [[A]]; can press "A / Cross" again to initiate another Axle Homing Shot.
+  - PlayStation: Tri-Tri-Tri >> Sqr >> [Crs]
+- Tricky Tornado Uppercut: (LB + LS Back + Y) -> [A]; can press "A / Cross" again to initiate another Axle Homing Shot.
   
-  - PlayStation: (R1 + LS Back + Tri) -> [[Crs]]
-- Unleashed Wild Combo: XX-YY-XX-Y-[[A]]; can press "A / Cross" again to initiate another Axle Homing Shot.
+  - PlayStation: (R1 + LS Back + Tri) -> [Crs]
+- Unleashed Wild Combo: XX-YY-XX-Y-[A]; can press "A / Cross" again to initiate another Axle Homing Shot.
   
-  - PlayStation: Sqr-Sqr >> Tri-Tri >> Sqr-Sqr >> Tri >> [[Crs]]
+  - PlayStation: Sqr-Sqr >> Tri-Tri >> Sqr-Sqr >> Tri >> [Crs]
     
   - If you press X* at XX-YY-XX-Y-(X*) and miss the early on-hit Multi-Kick, you may be able to go into ASN late.
     
