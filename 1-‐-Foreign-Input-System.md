@@ -499,7 +499,7 @@ True Held Inputs now replace the original "Release Inputs", allowing for better 
 
 The Axle Shot Network (ASN) is an *offensive & evasive mobility subsystem* made within <u>***Foreign Input System***</u>—which focused on expanding the combo capabilities of the Werehog. These two elements are showcased with the **Ricochet System** & **Axle Traversal System** respectively: the former leading to pinball-esque attacks, and the latter leading to a different means of on-field & in-combat traversal.
 
-##### Ways to access ASN...
+#### Ways to access ASN...
 
 **"[ ]" means hold; usually during the on-going attack animation, however the timing can vary!*
 
@@ -527,13 +527,13 @@ All of the footage presented here are produced from *earlier builds* of ASN—as
 
 ---
 
-##### Ricochet System
+#### Ricochet System
 [![Watch](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)
 
 Performing the Axle Homing Shot will send you straight into the Ricochet System.
 Inputs for each Axle Ricochet bounce are as follows:
 
-####### ***Ricochet Lv. 1*** - If you bounce *once*, on-hit:
+#### ***Ricochet Lv. 1*** - If you bounce *once*, on-hit:
 
 (*UI = Unique Input)
 
@@ -553,7 +553,7 @@ Inputs for each Axle Ricochet bounce are as follows:
 - B / Circle = Aerial Rush
   
 
-####### ***Ricochet Lv. 2*** - If you bounce *twice*, on-hit:
+#### ***Ricochet Lv. 2*** - If you bounce *twice*, on-hit:
 
 [Camera will **zoom out**.]
 
@@ -584,7 +584,7 @@ Inputs for each Axle Ricochet bounce are as follows:
 - B / Circle = Aerial Rush
   
 
-####### ***Ricochet Lv. 3*** - If you bounce *thrice*, on-hit:
+#### ***Ricochet Lv. 3*** - If you bounce *thrice*, on-hit:
 
 [Camera will **zoom out further** & game will **slow down** temporarily.]
 
@@ -626,7 +626,7 @@ Inputs for each Axle Ricochet bounce are as follows:
 - B / Circle = Aerial Rush
   
 
-##### Axle Traversal System
+#### Axle Traversal System
 
 <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys1.webp" width="640" height="360" autoplay loop></img>
 
@@ -724,7 +724,7 @@ You can expect to go into the Axle Traversal System (ATS).
   - Pressing "B / Circle" after the Axle Slash will activate the Ricochet Kick—if it connects, you will be in Axle Ricochet.
     
 
-##### Lesser Unleash State & Greater Unleash State
+#### Lesser Unleash State & Greater Unleash State
 
 <img width="640" height="360" alt="ASN_LesserGreaterUnleash-2" src="https://github.com/user-attachments/assets/387f957e-fe89-4258-b6e0-b6223dc66f85" />
 
@@ -805,7 +805,7 @@ Simply put:
   - If you manage to maintain Greater Unleash when the Unleash Meter runs out, you'll be in a state similar to the activatable Team Blast in <u>*Sonic Heroes*</u>—in other words, so long as you can keep it up, you can keep doing Greater Unleash Mode actions as base Werehog. - ini
     
 
-##### One last thing...
+#### One last thing...
 
 Make sure to be mindful of your **surroundings** while in this form of play—your skills in improvisation WILL be put to the test !!
 
