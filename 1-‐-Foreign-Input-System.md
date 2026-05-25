@@ -526,7 +526,7 @@ All of the footage presented here are produced from *earlier builds* of ASN—as
 
 ### Ricochet System
 
-https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp
+[![Watch the video](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)](https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys.webp)
 
 Performing the Axle Homing Shot will send you straight into the Ricochet System.
 Inputs for each Axle Ricochet bounce are as follows:
