@@ -483,6 +483,7 @@ This new mode seperately allows for balanced hit counter and critical attack sco
 <summary>Unleash the bullet with the 2nd Anniversary Update of FIS, with ver3.6!
 Quick-Starts & True Held Inputs refine your flow, and the Axle Shot Network is now LIVE.
 
+
 The Ricochet, Traversal, and Lesser/Greater Unleash States are now yours to comes to grips with...
 Give it your best shot.</summary>
 
