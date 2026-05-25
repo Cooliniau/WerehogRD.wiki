@@ -689,7 +689,7 @@ You can expect to go into the Axle Traversal System (ATS).
 **While in the Axle Traversal System [ATS], here's how you can go into the Ricochet System from there:**
 (The following must be done during an *Axle Slash*, which is "X / Square, Y / Triangle, or B / Circle" after doing an Axle Jump)
 
-<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_TraversalSys-Combos3.webp" width="427" height="240"></img>
+<img width="427" height="240" alt="ASN_TraversalSys-Combos3" src="https://github.com/user-attachments/assets/416a774b-aadf-4f05-b0d3-3ad42bf476d8" />
 
 - Pressing "A / Cross" during the Axle Slash leads to an Axle Homing Shot.
   
@@ -720,7 +720,7 @@ You can expect to go into the Axle Traversal System (ATS).
 
 ### Lesser Unleash State & Greater Unleash State
 
-<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-2.webp" width="640" height="360"></img>
+<img width="640" height="360" alt="ASN_LesserGreaterUnleash-2" src="https://github.com/user-attachments/assets/387f957e-fe89-4258-b6e0-b6223dc66f85" />
 
 Now, when going into Unleash Mode, there are two states to concern yourself with: Lesser & Greater Unleash.
 
@@ -728,7 +728,7 @@ Simply put:
 
 - <u>*Lesser Unleash*</u> is slower, yet has access to Axle Traversal combos that CAN send you into Greater Unleash.
 
-  <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-1.webp" width="427" height="240"></img>
+  <img width="427" height="240" alt="ASN_LesserGreaterUnleash-1" src="https://github.com/user-attachments/assets/5968ba7b-c3ad-4ebd-b773-f1e961a0d25a" />
   
   - Axle Homing Shot Mode, after **on-hit Ricochet:**
     
@@ -775,7 +775,7 @@ Simply put:
 
 - <u>***Greater Unleash***</u> is *VERY* fast, very easy to lose & has no access to Axle Traversal attacks.
 
-  <img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_LesserGreaterUnleash-3.webp" width="427" height="240" autoplay loop></img>
+  <img width="427" height="240" alt="ASN_LesserGreaterUnleash-3" src="https://github.com/user-attachments/assets/cc1928f7-7f00-4da9-8800-52558718e200" />
 
   - Axle Homing Shot Mode, after <u>**on-hit State Switch Kick**</u>:
     
@@ -804,5 +804,15 @@ Simply put:
 Make sure to be mindful of your **surroundings** while in this form of play—your skills in improvisation WILL be put to the test !!
 
 Other than that—<u>***have a blast "logging into" the Axle Shot Network***</u>. - ini
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys-Lv2-2.webp" width="640" height="360"></img>
+
+---
+
+<img width="640" height="360" alt="ASN_LesserGreaterUnleash-4" src="https://github.com/user-attachments/assets/5d43084c-814a-494f-b435-a178d41cae3b" />
+
+---
+
+<img src="https://file.garden/af76ptn7Ry9lYjcB/ASN-GIFs/WEBP/ASN_RicochetSys-Lv2-3.webp" width="640" height="360"></img>
 
 </details>
