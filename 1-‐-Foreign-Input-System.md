@@ -11,6 +11,8 @@ Foreign Input System achieves the next step in Sonic Unleashed's combat system b
 
 [![Watch the video](https://img.youtube.com/vi/QFMGfQANvIw/maxresdefault.jpg)](https://youtu.be/QFMGfQANvIw)
 
+[![Watch the video](https://img.youtube.com/vi/WDx-yhtwyew/maxresdefault.jpg)](https://youtu.be/WDx-yhtwyew)
+
 ------------
 
 ## FIS Terminology
