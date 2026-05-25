@@ -473,3 +473,29 @@ This new mode seperately allows for balanced hit counter and critical attack sco
 - Removed the armed slam-down's forward movement for Fallen Barrage, allowing for a consistent punch barrage.
 - Fixed the multi-hitbox of Flying Needle Attack
 - Other miscellaneous fixes that I forgot to mention.
+</details>
+
+------------
+
+## v3.6 - Integration of Quick-Starts, True Held Inputs, and the Axle Shot Network
+
+<details>
+<summary>Unleash the bullet with the 2nd Anniversary Update of FIS, with ver3.6!
+Quick-Starts & True Held Inputs refine your flow, and the Axle Shot Network is now LIVE.
+
+The Ricochet, Traversal, and Lesser/Greater Unleash States are now yours to comes to grips with...
+Give it your best shot.</summary>
+
+### What's new...
+Werehog R&D introduces the 2nd Anniversary update of Foreign Input System... Version 3.6!
+This update brings in Quick-Starts & Held Inputs for better combat flow, alongside the Axle Shot Network to evolve the offensive & evasive capability of Werehog combat!
+
+#### 1. Quick Starts
+Quick Starts are Werehog R&D's solution to minimizing end-lag for combo finishers! Once you fully execute a retail combo (through conventional means or through FICs and Wild Extenders), pressing Y or X will cycle you back to the first punch or claw attack of Were-Hammer and Wild Whirl respectively. Now players can enjoy a better combat flow when committing to longer combos and moving to newer combos on the fly!
+
+#### 2. Held Inputs
+True Held Inputs now replace the original "Release Inputs", allowing for better timing of such combos (i.e. Longitude Slash) without the misinputs caused by Release Inputs.
+
+#### 3. The Axle Shot Network
+
+</details>
