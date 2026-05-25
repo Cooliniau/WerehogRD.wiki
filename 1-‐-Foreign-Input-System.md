@@ -799,7 +799,7 @@ Simply put:
   - If you manage to maintain Greater Unleash when the Unleash Meter runs out, you'll be in a state similar to the activatable Team Blast in <u>*Sonic Heroes*</u>—in other words, so long as you can keep it up, you can keep doing Greater Unleash Mode actions as base Werehog. - ini
     
 
-## One last thing...
+### One last thing...
 
 Make sure to be mindful of your **surroundings** while in this form of play—your skills in improvisation WILL be put to the test !!
 
